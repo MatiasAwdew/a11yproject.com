@@ -1791,6 +1791,12 @@
 			"url": "https://helpx.adobe.com/acrobat/using/create-verify-pdf-accessibility.html"
 		},
 		{
+			"title": "Doc Remediator",
+			"description": "A free web tool that repairs tags, headings, tables, lists, links and reading order in PDF and Word documents, then checks PDFs against PDF/UA-1.",
+			"additional": "Matias Awdew",
+			"url": "https://docremediator.com/"
+		},
+		{
 			"title": "PDF Tagging and Reading Order (eight-part series on PDF accessibility)",
 			"description": "Making sure that PDFs are accessible to everyone, including those using assistive technologies like screen readers, refreshable braille displays, screen magnifiers, etc., can be a daunting technical process. In this article, we’ll address two basic PDF accessibility concepts – tagging and reading order. Then, in subsequent articles, we’ll address more specific topics in PDF accessibility.",
 			"additional": "CommonLook",
